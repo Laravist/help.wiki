@@ -1,0 +1,1 @@
+建议html5视频播放时添加speed rate，像YouTube那样。参考：https://github.com/mengguoru/Js_Html5VideoSpeedRate
